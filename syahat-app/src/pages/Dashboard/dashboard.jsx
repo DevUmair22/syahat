@@ -1,18 +1,18 @@
 import React, { useState, useEffect } from "react";
 // import Rating from '@mui/material/Rating';
-import icon from "./../assets/track-icon.png";
-import team from "./../assets/follower.png";
-import Header from "../components/header";
-import img from "./../assets/lady.png";
-import chart1 from "./../assets/chart1.png";
-import chart2 from "./../assets/chart2.png";
-import chart3 from "./../assets/chart3.png";
-import chart4 from "./../assets/chart4.png";
-import bgImg from "./../assets/bgimg.png";
-import profile from "./../assets/profile.jpg";
+import icon from "./../../assets/track-icon.png";
+import team from "./../../assets/follower.png";
+import Header from "./../../components/header";
+import img from "./../../assets/lady.png";
+import chart1 from "./../../assets/chart1.png";
+import chart2 from "./../../assets/chart2.png";
+import chart3 from "./../../assets/chart3.png";
+import chart4 from "./../../assets/chart4.png";
+import bgImg from "./../../assets/bgimg.png";
+import profile from "./../../assets/profile.jpg";
 import { MdArrowOutward, MdSearch } from "react-icons/md";
 import { FiArrowDownRight } from "react-icons/fi";
-import Table from "../components/table";
+import Table from "../../components/table";
 
 function useIsSmallScreen() {
   const [isSmall, setIsSmall] = useState(window.innerWidth < 640);

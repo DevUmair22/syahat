@@ -1,7 +1,8 @@
 import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
 import Signup from "../pages/signup.jsx";
 import Login from "../pages/login.jsx";
-import Dashboard from "../pages/dashboard.jsx";
+import Dashboard from '../pages/Dashboard/dashboard.jsx'
+import TourCreation from "../pages/tourCreation.jsx";
 
 function AppRoutes() {
   return (
@@ -9,8 +10,8 @@ function AppRoutes() {
       <Routes>
         <Route path="/sign-up" element={<Signup />} />
         <Route path="/login" element={<Login />} />
-
-        <Route path="/dashboard" element={<Dashboard />} />
+<Route path="/tour-creation"  element={<TourCreation/>}/>
+         <Route path="/dashboard" element={<Dashboard />} />
       </Routes>
     </Router>
   );

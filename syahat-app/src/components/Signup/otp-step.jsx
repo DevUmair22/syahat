@@ -13,9 +13,16 @@ export const OtpStep = () => {
       />
     );
   };
+  const steps=[
+    '  Personal Information',
+    'Agency Detail',
+'Verification',
+'Payment',
+'Packages',
+  ]
   return (
     <div className="bg-white p-8  shadow-lg rounded-lg">
-      <StepperHeader />
+      <StepperHeader steps={steps} />
       {/* stepper */}
 
       {/* form */}

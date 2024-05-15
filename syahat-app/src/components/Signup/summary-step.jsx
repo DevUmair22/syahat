@@ -5,9 +5,16 @@ import easypaisaImg from "../../assets/easypaisa.png";
 import jazzcashImg from "../../assets/jazzcash.png";
 
 export const SummaryStep = () => {
+  const steps=[
+    '  Personal Information',
+    'Agency Detail',
+'Verification',
+'Payment',
+'Packages',
+  ]
   return (
     <div className="flex flex-col bg-white rounded-lg p-16 my-8 gap-12 items-center">
-      <StepperHeader />
+      <StepperHeader steps={steps}/>
       <div className="bg-white flex flex-col md:flex-row gap-12 rounded-xl">
         <div className="flex flex-col gap-2 min-w-[40%]">
           <h1 className="text-md font-semibold text-gray-500">

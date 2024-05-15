@@ -1,10 +1,17 @@
 import { StepperHeader } from "../shared/StepperHeader";
 
 export const PersonalDetailsStep = () => {
+  const steps=[
+    '  Personal Information',
+    'Agency Detail',
+'Verification',
+'Payment',
+'Packages',
+  ]
   return (
     <div className="bg-white p-6 lg:p-8 col-span-2 shadow-lg rounded-lg">
         {/* Stepper */}
-        <StepperHeader/>
+        <StepperHeader steps={steps}/>
 
         {/* Profile */}
         <div className="mt-8 flex items-center flex-col text-gray-500">

@@ -1,41 +1,8 @@
 import Header from "../components/header.jsx";
-
 import step1Image from "../assets/Mask group.png";
+import { Steps, stepperConfig } from "../utils/constants.ts";
 
-import { Steps } from "../utils/constants.ts";
-import { PersonalDetailsStep } from "../components/Signup/personal-details.jsx";
-import { TermsStep } from "../components/Signup/terms.jsx";
-import { MapStep } from "../components/Signup/map-step.jsx";
-import { OtpStep } from "../components/Signup/otp-step.jsx";
-import { SuccesfulCreationStep } from "../components/Signup/succesful-creation.jsx";
-import { SummaryStep } from "../components/Signup/summary-step.jsx";
 
-const stepperConfig = {
-  [Steps.STEP1]: {
-    skipLayout: false,
-    component: PersonalDetailsStep,
-  },
-  [Steps.STEP2]: {
-    skipLayout: true,
-    component: TermsStep,
-  },
-  [Steps.STEP3]: {
-    skipLayout: false,
-    component: MapStep,
-  },
-  [Steps.STEP4]: {
-    skipLayout: false,
-    component: OtpStep,
-  },
-  [Steps.STEP5]: {
-    skipLayout: true,
-    component: SummaryStep,
-  },
-  [Steps.STEP6]: {
-    skipLayout: true,
-    component: SuccesfulCreationStep,
-  },
-};
 
 const StepperLayout = ({ children, skipLayout }) => {
   if (skipLayout) return children;

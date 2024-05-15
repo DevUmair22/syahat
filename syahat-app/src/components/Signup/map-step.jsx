@@ -3,10 +3,17 @@ import { StepperHeader } from "../shared/StepperHeader";
 import img from "./../../assets/map.png";
 
 export const MapStep = () => {
+  const steps=[
+    '  Personal Information',
+    'Agency Detail',
+'Verification',
+'Payment',
+'Packages',
+  ]
   return (
     <div className="bg-white p-6 lg:p-8 col-span-2 shadow-lg rounded-lg">
       {/* stepper */}
-      <StepperHeader />
+      <StepperHeader steps={steps} />
       {/* profile */}
       <div className="mt-6 flex items-center flex-col text-gray-400">
         <div className="border-2 rounded-full flex items-center justify-center w-20 h-20 bg-gray-400">
