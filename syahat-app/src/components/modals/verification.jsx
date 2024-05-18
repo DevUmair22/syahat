@@ -3,7 +3,7 @@ import Modelverify from '../../assets/Modelverifi.png';
 
 const Modal = ({ isOpen, onClose, children }) => {
   if (!isOpen) {
-    return null; // Don't render the modal if it's not open
+    return null; 
   }
 
   return (

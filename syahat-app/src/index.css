@@ -15,3 +15,15 @@
     background-repeat: no-repeat;
     
 }
+
+.profileBarImage{
+    background-image: url('./assets/bgimg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.step-image{
+    background-image: url('./assets/map2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}

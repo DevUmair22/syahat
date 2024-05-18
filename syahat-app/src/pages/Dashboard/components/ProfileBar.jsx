@@ -1,14 +1,14 @@
 import React from 'react'
-import bgImg from "./../../../assets/bgimg.png";
+
 import profile from "./../../../assets/profile.jpg";
 const ProfileBar = () => {
   return (
-    <div className=" mx-auto px-1 ">
-    <div className="rounded-xl w-full min-w-[415px] border flex flex-col shadow-xl ">
-      <div className="h-1/3 border border-b-1">
-        <div className=" relative h-1/2 w-full">
-          <div>
-            <img src={bgImg} className="w-full h-full bg-cover" />
+    <div className=" mx-auto px-10 ">
+    <div className="rounded-xl w-full min-w-[300px] border flex flex-col shadow-xl ">
+      <div className="h-1/3 border border-b-1 rounded-t-xl">
+        <div className=" relative h-1/2 w-full rounded-t-xl ">
+          <div  className="w-full profileBarImage h-28 bg-fit rounded-t-xl " >
+          
           </div>
           <div className="flex  justify-center w-full h-24  -mt-14 ">
             <img src={profile} className="w-24 h-24 rounded-full " />

@@ -14,7 +14,7 @@ import { MdArrowOutward, MdSearch } from "react-icons/md";
 import { FiArrowDownRight } from "react-icons/fi";
 import Table from "../../components/table";
 
-function useIsSmallScreen() {
+any function useIsSmallScreen() {
   const [isSmall, setIsSmall] = useState(window.innerWidth < 640);
 
   useEffect(() => {
@@ -239,7 +239,7 @@ const Dashboard = () => {
                           className="w-4 h-4 ms-1 text-gray-300 dark:text-gray-500"
                           aria-hidden="true"
                           xmlns="http://www.w3.org/2000/svg"
-                          fill="currentColor"
+                          fill="currentColor"bg-gradient-to-r from-[#0B6F77] to-[#9EC341] 
                           viewBox="0 0 22 20"
                         >
                           <path d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
@@ -251,7 +251,7 @@ const Dashboard = () => {
                 </div>
                 <div className="h-2/3 p-2">
                   <div className="w-full py-2 px-1">
-                    <div className="text-center rounded-full bg-gradient-to-r from-green-900 to-lime-500 font-semibold py-1 text-white">
+                    <div className="text-center rounded-full bg-gradient-to-r from-[#0B6F77] to-[#9EC341]  font-semibold py-1 text-white">
                       Dashboard
                     </div>
                   </div>
@@ -518,7 +518,7 @@ const Dashboard = () => {
                     className={`rounded-lg text-white flex flex-col w-full py-2 divide-y ${item.bgColor}`}
                   >
                     <div className=" h-2/5 px-1 py-1">
-                      <h1 className="font-semibold text-md text-center mb-4 ">
+                      <h1 className="font-semibold text-sm md:text-md text-center mb-4 ">
                         {item.name}
                       </h1>
                     </div>
@@ -568,9 +568,9 @@ const Dashboard = () => {
             </div>
             <div className="bg-gray-50 rounded-md px-2 flex-col flex py-4 border my-1">
               <h1 className="pl-3 pb-1  ">Insights overview</h1>
-              <div className=" w-full flex sm:flex-row flex-col justify-evenly ">
-                <img src={chart1} className="w-80 h-40  " />
-                <img src={chart2} className="w-80 h-40  " />
+              <div className=" w-full flex  ">
+                <img src={chart1} className="w-1/2 h-40  " />
+                <img src={chart2} className="w-1/2 h-40  " />
               </div>
               <div className=" flex items-center justify-evenly">
                 <img src={chart3} className="w-auto h-52  " />
@@ -628,14 +628,14 @@ const Dashboard = () => {
               </div>
             </div>
           </div>
-          <div className="w-full sm:w-2/6 ">
+          <div className="w-full lg:w-2/6 ">
             <div className="rounded-lg border flex flex-wrap mx-auto ">
-              <div className="bg-gradient-to-r from-green-900 to-lime-500 text-[24px] font-medium px-3 py-2 flex w-full rounded-t-lg text-white">
+              <div className="bg-gradient-to-r from-[#0B6F77] to-[#9EC341] text-xl font-medium px-3 py-2 flex w-full rounded-t-lg text-white">
                 Chats
               </div>
               <div className="flex flex-wrap">
-                <div className="flex justify-center items-center gap-1 py-2 w-full px-2 text-sm font-semibold">
-                  <div className="rounded-full flex border px-3 py-2 bg-gradient-to-r from-green-900 to-lime-500 text-white mx-auto w-3/10 ">
+                <div className="flex justify-center items-center gap-1 py-2 w-full px-2 text-sm font-medium">
+                  <div className="rounded-full flex border px-3 py-2 bg-gradient-to-r from-[#0B6F77] to-[#9EC341]  text-white mx-auto w-3/10 ">
                     Community
                   </div>
                   <div className="rounded-full flex border px-5 py-2   mx-auto w-3/10">
