@@ -27,3 +27,8 @@
     background-size: cover;
     background-repeat: no-repeat;
 }
+.tours-image{
+    background-image: url('./assets/tourImg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}

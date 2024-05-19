@@ -7,7 +7,7 @@ const AppLayout = ({ children, skipLayout }) => {
         <div className="flex flex-col w-full h-auto justify-center items-center">
       <Header />
 
-      <div className="flex w-full h-full py-8 px-4  lg:items-start lg:justify-center">
+      <div className="flex flex-col md:flex-row w-full h-full py-8 px-4  lg:items-start lg:justify-center">
      {children}
       </div>
       </div>

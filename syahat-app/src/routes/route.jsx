@@ -3,6 +3,7 @@ import Signup from "../pages/signup.jsx";
 import Login from "../pages/login.jsx";
 import Dashboard from '../pages/Dashboard/dashboard.jsx'
 import TourCreation from "../pages/tourCreation.jsx";
+import Tours from "../pages/tours.jsx";
 
 function AppRoutes() {
   return (
@@ -12,6 +13,7 @@ function AppRoutes() {
         <Route path="/login" element={<Login />} />
 <Route path="/tour-creation"  element={<TourCreation/>}/>
          <Route path="/dashboard" element={<Dashboard />} />
+         <Route path="/tours" element={<Tours />} />
       </Routes>
     </Router>
   );

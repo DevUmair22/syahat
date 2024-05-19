@@ -3,8 +3,8 @@ import React from 'react'
 import profile from "./../../../assets/profile.jpg";
 const ProfileBar = () => {
   return (
-    <div className=" mx-auto px-10 ">
-    <div className="rounded-xl w-full min-w-[300px] border flex flex-col shadow-xl ">
+    <div className=" mx-auto flex px-10 ">
+    <div className="rounded-xl w-full min-w-[300px] h-full border flex flex-col shadow-xl ">
       <div className="h-1/3 border border-b-1 rounded-t-xl">
         <div className=" relative h-1/2 w-full rounded-t-xl ">
           <div  className="w-full profileBarImage h-28 bg-fit rounded-t-xl " >
