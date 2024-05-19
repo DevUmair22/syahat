@@ -1,26 +1,20 @@
 import React from "react";
 import AppLayout from "../AppLayout";
 import ProfileBar from "./Dashboard/components/ProfileBar";
-import { Steps, tourStepperConfig } from "../utils/constants";
+import { TourSteps, tourStepperConfig } from "../utils/constants";
 import { StepperHeader } from "../components/shared/StepperHeader";
 
 
-const StepperLayout = ({ children, skipLayout }) => {
-    const steps=[
-        'Basic Details',
-        'Tour Itenary',
-    'Tour Details & Activities',
-    'Tour Packages',
+const StepperLayout = ({ children ,currentStep}) => {
 
-      ]
-    if (skipLayout) return children;
+  
     return (
       <div className="flex-grow w-full h-full mx-auto  px-4 ">
         <div className="border w-full h-full gap-2 flex flex-col rounded-lg shadow-md">
             <div className="text-[#558F69] text-[1.5rem] font-medium w-full text-center py-2 ">
                 Create a new Tour
             </div>
-        <StepperHeader steps={steps}/>
+        <StepperHeader  current={currentStep}/>
 
         {children}
         </div>
@@ -31,7 +25,7 @@ const StepperLayout = ({ children, skipLayout }) => {
 
 
 const TourCreation = () => {
-    const currentStep = Steps.STEP2;
+    const currentStep = TourSteps.BASIC_DETAILS;
     const InputBox = () => {
         return (
           <input
@@ -46,7 +40,7 @@ const TourCreation = () => {
   const RenderCurrentStep = () => {
     const StepperContent = tourStepperConfig[currentStep].component;
     return (
-      <StepperLayout >
+      <StepperLayout currentStep={currentStep} >
         <StepperContent />
       </StepperLayout>
     );
